@@ -1,2 +1,4 @@
-# Ola_Mundo
-Primeiro repositório versionado do curso Git & GitHub do Curso em Vídeo.
+# Olá, Mundo!
+Primeiro repositório versionado do Curso Em Vídeo sobre Git & GitHub.
+
+Exercício de aula.
